@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0014-longest-common-prefix](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0058-length-of-last-word) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0097-interleaving-string) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0494-target-sum) |
@@ -373,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0223-rectangle-area) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
