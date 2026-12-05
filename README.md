@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0042-trapping-rain-water](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0057-insert-interval) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0015-3sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0169-majority-element) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0067-add-binary) |
 | [0097-interleaving-string](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0097-interleaving-string) |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0012-integer-to-roman](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
