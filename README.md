@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0078-subsets](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0169-majority-element) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0070-climbing-stairs](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0338-counting-bits](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0338-counting-bits) |
 | [0494-target-sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0494-target-sum) |
