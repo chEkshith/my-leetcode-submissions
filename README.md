@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0067-add-binary](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0172-factorial-trailing-zeroes) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0029-divide-two-integers](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0191-number-of-1-bits) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0022-generate-parentheses](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0089-gray-code) |
 | [0494-target-sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
