@@ -4,7 +4,7 @@ A collection of LeetCode questions to ace the coding interview
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array 
-|  |
+|  | 
 | ------- |
 | [0001-two-sum](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/chEkshith/my-leetcode-submissions/tree/master/0004-median-of-two-sorted-arrays) |
